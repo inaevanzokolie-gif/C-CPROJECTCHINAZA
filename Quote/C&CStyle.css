@@ -1,0 +1,366 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(5, 5, 66);
+  color: white;
+}
+/* Header */
+.head {
+  background-color: rgb(14, 14, 93);
+  padding-top: 1rem;
+  padding-bottom: 3rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.head .home .homeul {
+  display: flex;
+  list-style: none;
+  margin-left: 1rem;
+  gap: 1rem;
+}
+.head .home .homeul .maker .makerquote .makerquote-butt {
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  color: rgb(3, 3, 74);
+  background-color: gold;
+  padding: 0.5rem;
+  border-radius: 0.3rem;
+}
+.head .home .homeul .maker .makerquote .makerquote-butt:hover {
+  font-size: 1.2rem;
+  background-color: transparent;
+  color: white;
+  cursor: pointer;
+  border-style: none;
+}
+/* .head .logo .logo-insp {
+  
+  margin-left: 1rem;
+} */
+.head .logo .logo-insp .logoinsp-a {
+  color: white;
+  text-decoration: none;
+  font-size: 2.5rem;
+  margin-left: 1rem;
+}
+.head .logo .logo-insp .logoinsp-a:hover {
+  font-size: 3rem;
+  background-color: transparent;
+  color: gold;
+  cursor: pointer;
+  font-style: italic;
+}
+/* bodies */
+.bodies {
+  text-align: center;
+  padding: 1rem;
+}
+.quotefree {
+  font-size: 4.5rem;
+  font-family: "Times New Roman", Times, serif;
+}
+.inspo {
+  font-size: 3rem;
+}
+.inspiremee {
+  font-size: 2rem;
+}
+/* button generate code */
+.cen {
+  text-align: center;
+  padding: 1rem;
+}
+.cen .genn .gen-code {
+  font-size: 5rem;
+  border-radius: 2.8rem;
+  background-color: gold;
+}
+.cen .genn .gen-code .gencode-ref {
+  text-decoration: none;
+  color: rgb(3, 3, 74);
+  padding: 2rem;
+}
+.cen .genn .gen-code:hover {
+  background-color: transparent;
+  border-style: none;
+}
+.cen .genn .gen-code .gencode-ref:hover {
+  color: white;
+}
+.section-first {
+  padding-left: 1rem;
+  padding-right: 1rem;
+
+  /* padd
+  padding: 3rem; */
+  text-align: center;
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  margin-bottom: 1.5rem;
+}
+.section-first .first .sectionfirst-button {
+  padding-top: 6rem;
+  padding-bottom: 5.4rem;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  font-size: 2rem;
+  background-color: rgb(14, 14, 93);
+  color: white;
+  border-radius: 0.5rem;
+  border-style: none;
+}
+.section-first .first .sectionfirst-button .first-make {
+  padding: 1rem;
+}
+.section-first .second .second-second {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+  font-size: 2rem;
+  background-color: rgb(14, 14, 93);
+  color: white;
+  border-radius: 0.5rem;
+  border-style: none;
+}
+.section-first .second .second-second .second-did {
+  padding: 1rem;
+}
+.section-first .third .third-third {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+  font-size: 2rem;
+  background-color: rgb(14, 14, 93);
+  color: white;
+  border-radius: 0.5rem;
+  border-style: none;
+}
+.section-first .third .third-third .third-download {
+  padding: 1rem;
+}
+.youneed .youneed-tool {
+  padding-left: 0.5rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  font-size: 2rem;
+}
+.youneed-youneed {
+  text-align: center;
+  padding: 2rem;
+}
+.youneed-youneed .youneed-sign {
+  background-color: gold;
+  font-size: 3rem;
+  border-radius: 2rem;
+  cursor: pointer;
+  padding: 0.5rem;
+  font-family: "Times New Roman", Times, serif;
+}
+.youneed-youneed .youneed-sign .youneed-a {
+  text-decoration: none;
+  color: rgb(3, 3, 74);
+}
+.youneed-youneed .youneed-sign:hover {
+  background-color: transparent;
+  border-style: none;
+}
+.youneed-youneed .youneed-sign .youneed-a:hover {
+  color: white;
+}
+.home-footer {
+  text-align: center;
+  background-color: rgb(14, 14, 93);
+  padding: 2rem;
+  font-size: 1.5rem;
+}
+
+/* CSS FOR MAKE QUOTE */
+.head-quote {
+  background-color: rgb(14, 14, 93);
+  padding-top: 1rem;
+  padding-bottom: 3rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.head-quote .home-quote .homeul {
+  display: flex;
+  list-style: none;
+  margin-left: 1rem;
+  margin-right: 1rem;
+  gap: 3rem;
+}
+.head-quote .home-quote .homeul .maker .makerquote .makerquote-butt {
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  color: rgb(3, 3, 74);
+  background-color: gold;
+  padding: 0.5rem;
+  border-radius: 0.3rem;
+}
+.head-quote .home-quote .homeul .maker .makerquote .makerquote-butt:hover {
+  font-size: 1.2rem;
+  background-color: transparent;
+  color: white;
+  cursor: pointer;
+  border-style: none;
+}
+.head-quote .logo .logo-insp .logoinsp-a {
+  color: white;
+  text-decoration: none;
+  font-size: 2.5rem;
+  margin-left: 1rem;
+}
+.head-quote .logo .logo-insp .logoinsp-a:hover {
+  font-size: 3rem;
+  background-color: transparent;
+  color: gold;
+  cursor: pointer;
+  font-style: italic;
+}
+
+/* button generate code */
+.cen-gen {
+  margin: 2rem;
+  text-align: center;
+  padding: 2rem;
+}
+.cen-gen .genn-cen .genn-code {
+  font-size: 6.5rem;
+  border-radius: 4rem;
+  background-color: gold;
+}
+.cen-gen .genn-cen .genn-code .genncode-ref {
+  text-decoration: none;
+  color: rgb(3, 3, 74);
+  padding: 2rem;
+}
+.cen-gen .genn-cen .genn-code:hover {
+  background-color: transparent;
+  border-style: none;
+}
+.cen-gen .genn-cen .genn-code .genncode-ref:hover {
+  color: white;
+}
+footer {
+  text-align: center;
+  background-color: rgb(14, 14, 93);
+
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+  font-size: 1rem;
+}
+
+/* CSS FOR GET APP STYLE */
+.coming-class {
+  margin: 4rem;
+  padding: 2rem;
+  background-color: gold;
+  color: rgb(3, 3, 74);
+  font-size: 4.1rem;
+  text-align: center;
+}
+
+/* CSS FOR QUOTE! */
+.white-cory {
+  background-color: rgb(15, 15, 154);
+  color: rgb(3, 3, 74);
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.white {
+  background-color: rgb(177, 154, 3);
+  height: 80vh;
+  width: 70%;
+  text-align: center;
+  border: none;
+  border-radius: 10px;
+  padding: 15px;
+}
+.quote1 {
+  font-size: 20px;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+}
+.author {
+  font-style: italic;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  text-align: right;
+  font-size: small;
+}
+.cory {
+  padding-top: 1rem;
+  display: flex;
+  gap: 4rem;
+}
+.cory-img {
+  border-radius: 1rem;
+  height: 200px;
+  width: 200px;
+}
+.corry {
+  padding: 0.2rem;
+  font-size: 33px;
+  text-align: left;
+}
+/* align-items: baseline;  */
+.div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.left {
+  display: flex;
+  width: 20%;
+  justify-content: space-between;
+}
+.box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  border: 2px solid black;
+  padding: 15px;
+}
+.new-quote-button {
+  background-color: rgb(12, 12, 173);
+  padding: 0.8rem 1rem;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+.new-quote-button .newquote-link {
+  color: white;
+  text-decoration: none;
+  font-size: 10px;
+  font-weight: 100;
+}
+
+/* CSS FOR QUOTE2 */
+
+/* CSS FOR QUOTE3 */
+.stevie {
+  padding: 0.2rem;
+  font-size: 27px;
+  text-align: left;
+}
+.cory-stevie {
+  padding-top: 1rem;
+  display: flex;
+  gap: 3rem;
+}
